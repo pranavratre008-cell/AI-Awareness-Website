@@ -1,0 +1,61 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AI_Topics>
+
+    <Topic>
+
+        <Name>Artificial Intelligence</Name>
+
+        <Description>
+            Technology that allows machines to perform
+            tasks requiring human intelligence.
+        </Description>
+
+        <Example>ChatGPT</Example>
+
+    </Topic>
+
+
+    <Topic>
+
+        <Name>Machine Learning</Name>
+
+        <Description>
+            A branch of AI that allows computers
+            to learn from data.
+        </Description>
+
+        <Example>Recommendation Systems</Example>
+
+    </Topic>
+
+
+    <Topic>
+
+        <Name>Natural Language Processing</Name>
+
+        <Description>
+            Technology that helps computers understand
+            human language.
+        </Description>
+
+        <Example>Voice Assistants</Example>
+
+    </Topic>
+
+
+    <Topic>
+
+        <Name>Computer Vision</Name>
+
+        <Description>
+            Technology that helps computers understand
+            images and videos.
+        </Description>
+
+        <Example>Face Recognition</Example>
+
+    </Topic>
+
+</AI_Topics>
